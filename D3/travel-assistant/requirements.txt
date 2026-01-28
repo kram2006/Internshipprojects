@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langchain-google-genai
+langgraph
+langchain-core
+python-dotenv
+pydantic
+requests

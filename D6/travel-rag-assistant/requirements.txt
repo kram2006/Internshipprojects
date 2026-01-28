@@ -1,0 +1,39 @@
+# Core Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+pydantic-settings==2.6.0
+
+# LLM & LangChain
+langchain==0.3.7
+langchain-google-genai==2.0.4
+langchain-community==0.3.5
+langgraph==0.2.45
+
+# Embeddings
+sentence-transformers==3.3.1
+google-generativeai==0.8.3
+
+# Vector Database
+qdrant-client==1.12.1
+
+# Caching
+redis==5.2.0
+hiredis==3.0.0
+
+# Observability
+langfuse==2.53.4
+prometheus-client==0.21.0
+prometheus-fastapi-instrumentator==7.0.0
+
+# Wikipedia Data Collection (ONLY ONE LINE - REMOVE wikipediaapi==0.7.1)
+Wikipedia-API==0.7.1
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.3
+tqdm==4.67.1
+
+# Testing
+pytest==8.3.3
+httpx==0.27.2

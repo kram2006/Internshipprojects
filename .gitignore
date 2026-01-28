@@ -1,0 +1,133 @@
+# ========================================
+# 🔒 CRITICAL: API Keys & Secrets
+# ========================================
+.env
+.env.local
+.env.*.local
+.env*.txt
+*.api_key
+*.key
+*.secret
+*credentials*
+*password*
+
+# ========================================
+# 🐍 Python Cache & Bytecode
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ========================================
+# 📓 Jupyter Notebook
+# ========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ========================================
+# 💾 Cache & Temp Files
+# ========================================
+.cache/
+cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+*.log
+output.txt
+test_output.txt
+debug.log
+
+# ========================================
+# 📦 Zip Files & Submissions
+# ========================================
+*.zip
+*.tar.gz
+*.rar
+
+# ========================================
+# 🖥️ OS Files
+# ========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+
+# ========================================
+# 🔧 IDE & Editor
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ========================================
+# 🌍 Virtual Environments
+# ========================================
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# ========================================
+# 🐋 Docker & Containerization
+# ========================================
+.dockerignore
+docker-compose.override.yml
+
+# ========================================
+# 🗄️ Database & Storage Files
+# ========================================
+dump.rdb
+*.rdb
+*.sqlite
+*.sqlite3
+*.db
+qdrant_storage/
+vectors.db
+
+# ========================================
+# 🧠 LLM/Cache/Memory Files
+# ========================================
+mem0_cache/
+vector_cache/
+langfuse_traces/
+embedding_cache/
+
+# ========================================
+# 📊 Node & NPM (if used)
+# ========================================
+node_modules/
+npm-debug.log
+yarn-error.log

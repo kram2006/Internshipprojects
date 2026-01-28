@@ -1,0 +1,67 @@
+======================================================================
+RAG Travel Assistant API (D4) Test Run: 2026-01-14 00:55:40
+======================================================================
+
+======================================================================
+RAG Travel Assistant API (D4) - Visible Test Suite
+======================================================================
+
+This test validates OpenAPI spec compliance and basic RAG functionality.
+
+
+======================================================================
+Test 1: Basic Visa Query
+======================================================================
+Payload: {
+  "query": "What are visa requirements for Indians traveling to Japan?"
+}
+Response time: 4426ms
+Response data keys: ['answer', 'retrieved_context', 'debug']
+✅ Response structure valid
+✅ Content quality good
+✅ RAG functionality working
+
+--- Response Summary ---
+Answer length: 501 characters
+Retrieved contexts: 3
+Score range: 0.507 - 0.756
+✅ Test passed successfully
+
+======================================================================
+Test 2: Cultural Information Query
+======================================================================
+Payload: {
+  "query": "What are local customs I should know when visiting Thailand?"
+}
+Response time: 6648ms
+Response data keys: ['answer', 'retrieved_context', 'debug']
+✅ Response structure valid
+✅ Content quality good
+✅ RAG functionality working
+
+--- Response Summary ---
+Answer length: 468 characters
+Retrieved contexts: 3
+Score range: 0.517 - 0.688
+✅ Test passed successfully
+
+======================================================================
+Test 3: Missing Field (Should Return 422)
+======================================================================
+Payload: {}
+Response time: 2072ms
+✅ Correctly returned 422 for invalid input
+
+======================================================================
+FINAL TEST RESULTS
+======================================================================
+Test 1: ✅ PASSED
+Test 2: ✅ PASSED
+Test 3: ✅ PASSED
+
+Tests Passed: 3/3
+🎉 ALL TESTS PASSED! Your API is working correctly.
+
+💡 Your API meets the basic requirements. Ready for submission!
+
+======================================================================
