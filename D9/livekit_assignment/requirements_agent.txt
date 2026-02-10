@@ -1,0 +1,12 @@
+# LiveKit Agents Core
+livekit-agents[silero,turn-detector]~=1.3
+aiohttp<3.10
+
+# OpenRouter Integration (via OpenAI plugin)
+livekit-plugins-openai~=1.3
+
+# Audio Enhancement
+livekit-plugins-noise-cancellation~=0.2
+
+# Environment Variables
+python-dotenv>=1.0.0

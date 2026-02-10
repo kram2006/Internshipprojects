@@ -1,0 +1,27 @@
+==================================================
+SESSION SUMMARY
+==================================================
+
+PERFORMANCE METRICS
+
+1) TRUE E2E (Speech End -> Agent Audio Start)
+   • Median: 1744.69ms
+   • P95:    4082.37ms
+
+2) COMPONENT BREAKDOWN
+   • STT                    med=    0.00ms  p95=    0.00ms
+   • STT AUDIO DURATION     med= 3550.00ms  p95= 5100.00ms
+   • LLM                    med= 2720.31ms  p95= 3498.51ms
+   • LLM TTFT               med= 1007.14ms  p95= 2385.97ms
+   • TTS                    med=17235.85ms  p95=22971.08ms
+   • TTS TTFB               med=  274.86ms  p95=  447.04ms
+   • LLM TPS                 med=   74.21 tok/s
+
+3) INTERRUPTIONS & TURNS
+   • User Turns:   34
+   • Interruptions: 14
+   • Interruption Rate: 1.68 / min
+
+4) STABILITY
+   • Duration: 500.29s
+==================================================
