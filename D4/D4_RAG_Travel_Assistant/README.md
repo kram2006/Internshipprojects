@@ -31,6 +31,17 @@ This repository implements a small RAG pipeline tailored for travel-related quer
 
 ---
 
+## 🧰 Tech Stack
+
+- Python + FastAPI
+- LangChain + LangGraph
+- Google Gemini 2.5 Flash
+- Qdrant vector database
+- Sentence-transformers embeddings
+- Jupyter Notebook (`D4_assignment.ipynb`)
+
+---
+
 ## 🏗️ Project Structure
 
 Top-level layout:
@@ -160,4 +171,3 @@ Built as a Day 4 assignment demonstrating a compact RAG pipeline using open-sour
 ## License
 
 This project is provided for educational purposes. See repository owner for licensing preferences.
-

@@ -1,5 +1,6 @@
 # ML-Based Safety Guardrails API
 
+## 📖 Overview
 A production-grade FastAPI application that implements **5-layer ML-based safety validation** without relying on OpenAI. The system detects and prevents harmful content, PII exposure, and prompt injection attacks using advanced NLP models and Google Gemini.
 
 ## 🎯 Key Features
@@ -15,6 +16,15 @@ A production-grade FastAPI application that implements **5-layer ML-based safety
 - **ML-Based Detection Only** - No hardcoded keyword lists, pure machine learning
 - **PII Anonymization** - Automatic detection and redaction of sensitive information
 - **Prompt Injection Protection** - Multi-layer defense against jailbreak attempts
+
+## 🧰 Tech Stack
+
+- Python + FastAPI
+- Google Gemini 2.5 Flash
+- Guardrails AI (DetectPII, ToxicLanguage)
+- Microsoft Presidio + spaCy
+- Pydantic
+- Jupyter Notebook (`D7_Assignment.ipynb`)
 
 ## 📋 Requirements
 

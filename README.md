@@ -1,332 +1,90 @@
-# InternshipProjects - Travel Assistant & Safety Guardrails
+# 📚 Internship Mini Projects (D1–D7)
 
-Complete collection of 7 internship projects (D1-D7) focused on:
-- 🗺️ Travel Assistant APIs using Google Gemini
-- 🔗 RAG (Retrieval Augmented Generation) systems
-- 🧠 Memory-enhanced conversational AI
-- 🛡️ Safety Guardrails & PII Detection
+## 📖 Overview
+This repository contains a structured GenAI learning path across seven assignments, from basic LLM APIs to production-style RAG and safety guardrails. Most projects expose FastAPI endpoints with companion `.py` scripts and `.ipynb` notebooks for learning and reproducibility.
 
----
+## ✅ Repository Snapshot
 
-## 📁 Project Structure
+- **Language composition:** **59.6% Python** and **40.4% Jupyter Notebook**
+- **Primary focus:** Travel assistant systems, RAG pipelines, memory/caching, and safety guardrails
+- **Project style:** API-first Python apps (`main.py`, `test_api.py`) with notebook walkthroughs (`*.ipynb`)
 
-```
-InternshipProjects/
-├── D1/ - Travel Assistant (Basic Gemini API)
-├── D2/ - Travel Assistant (Prompt Engineering)
-├── D3/ - Travel Assistant (LangGraph State Management)
-├── D4/ - Travel RAG Assistant (Qdrant Vector DB)
-├── D5/ - Memory-Enhanced Travel Assistant (Mem0 + Redis)
-├── D6/ - Advanced Travel RAG (Caching + Monitoring)
-├── D7/ - Safety Guardrails (PII Detection + Toxic Content)
-├── TREE.md - Complete file structure
-├── API_SAFETY_GUIDE.md - Important safety information
-└── .gitignore - Git configuration (sensitive files excluded)
-```
+## ✨ Key Features
+- Progressive project path from basic prompting to production-minded RAG and safety workflows
+- Consistent FastAPI + Python implementation style across D1–D7
+- Notebook-first learning support (`.ipynb`) alongside runnable scripts (`.py`)
 
----
+## 🧰 Tech Stack
+- Python, FastAPI, Pydantic, Uvicorn
+- LangChain ecosystem (LangChain, LangGraph)
+- Google Gemini models
+- Qdrant, Redis, Mem0, Prometheus, Langfuse (project-dependent)
+- Jupyter Notebook for guided assignment exploration
 
-## 🔒 IMPORTANT: API SAFETY
+## 🗂️ Project Index
 
-**This repository has been cleaned for GitHub upload with MAXIMUM safety:**
+| Project | Focus | README |
+|---|---|---|
+| D1 | Basic Gemini-powered Travel Assistant | [D1/travel-assistant/README.md](D1/travel-assistant/README.md) |
+| D2 | Prompt engineering + few-shot travel assistant | [D2/travel-assistant/README.md](D2/travel-assistant/README.md) |
+| D3 | LangGraph workflow travel assistant | [D3/travel-assistant/README.md](D3/travel-assistant/README.md) |
+| D4 | RAG travel assistant with Qdrant | [D4/D4_RAG_Travel_Assistant/README.md](D4/D4_RAG_Travel_Assistant/README.md) |
+| D5 | Memory-enhanced assistant with Mem0 + Redis cache | [D5/D5_assignment/README.md](D5/D5_assignment/README.md) |
+| D6 | Advanced travel RAG with fingerprint + semantic cache + observability | [D6/travel-rag-assistant/README.md](D6/travel-rag-assistant/README.md) |
+| D7 | ML-based guardrails (PII, toxicity, injection defenses) | [D7/guardrails-assignment/README.md](D7/guardrails-assignment/README.md) |
 
-✅ **Deleted:**
-- ❌ All `.env` configuration files (API keys)
-- ❌ All `__pycache__/` Python cache
-- ❌ All `*.pyc` compiled files
-- ❌ All `*.zip` submission files
-- ❌ All `.cache/` directories
-- ❌ All `output.txt` logs
+## 🚀 Setup Instructions
 
-✅ **Preserved:**
-- ✅ All source code (`.py` files)
-- ✅ All Jupyter notebooks (`.ipynb`)
-- ✅ Documentation (`README.md` in each project)
-- ✅ Dependency lists (`requirements.txt`)
-- ✅ Project structure
-
-**🔐 NO API KEYS are stored in this repository.**
-
----
-
-## 🚀 Quick Start (Development Only)
-
-### 1. Clone Repository
+### 1) Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/InternshipProjects.git
-cd InternshipProjects
+git clone https://github.com/kram2006/Internship_mini_projects.git
+cd Internship_mini_projects
 ```
 
-### 2. Choose a Project
+### 2) Enter a project folder
 ```bash
-cd D1/travel-assistant  # or any D2-D7
+cd D1/travel-assistant
 ```
 
-### 3. Create Environment File
-```bash
-cp .env.example .env  # If it exists
-# Edit .env and add your API keys
-```
-
-### 4. Install Dependencies
+### 3) Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Enable API (Optional - For Local Development)
-Edit `main.py` and change:
-```python
-API_DISABLED = True  # Change to False
-```
+### 4) Configure environment variables
+Create a `.env` file in the selected project folder and add required API keys (for example `GOOGLE_API_KEY`).
 
-### 6. Run Application
+## ▶️ Running the Applications
+
+Most projects run with:
+
 ```bash
-# For FastAPI projects
 python main.py
-
-# For Jupyter notebooks
-jupyter notebook D*_assignment.ipynb
 ```
 
----
+Most APIs are available at `http://localhost:${API_PORT}` (default commonly `8001`), with Swagger docs at `/docs` when enabled.
 
-## 📚 Project Details
+## 🧪 Testing
 
-### D1: Travel Assistant - Basic
-- **Goal**: Learn Google Gemini API with FastAPI
-- **Key Concepts**: LLM prompting, rate limiting
-- **Models**: Gemini 2.5 Flash (FREE)
-- **Cost**: $0 (within free tier)
-
-### D2: Travel Assistant - Prompt Engineering
-- **Goal**: Master prompt templates and engineering
-- **Key Concepts**: PromptTemplate, chain prompting
-- **Models**: Gemini 2.5 Flash
-- **Cost**: $0 (within free tier)
-
-### D3: Travel Assistant - LangGraph
-- **Goal**: Implement state machines for agent workflows
-- **Key Concepts**: State graphs, agent routing
-- **Models**: Gemini 2.5 Flash
-- **Cost**: $0 (within free tier)
-
-### D4: Travel RAG - Vector Database
-- **Goal**: Build retrieval-augmented generation system
-- **Key Concepts**: Embeddings, Qdrant, vector search
-- **Services**: Gemini + Qdrant (open-source)
-- **Cost**: $0 (open-source Qdrant)
-
-### D5: Memory-Enhanced Travel Assistant
-- **Goal**: Add persistent memory to conversations
-- **Key Concepts**: Mem0 service, Redis caching, user sessions
-- **Services**: Gemini + Mem0 + Redis
-- **Cost**: ⚠️ Mem0 may have costs
-
-### D6: Advanced Travel RAG
-- **Goal**: Production-grade RAG with monitoring
-- **Key Concepts**: Hybrid search, caching, metrics, tracing
-- **Services**: Embeddings + Qdrant + Redis + Prometheus + Langfuse
-- **Cost**: ⚠️ Langfuse may have costs
-
-### D7: Safety Guardrails
-- **Goal**: Implement multi-layer safety filters
-- **Key Concepts**: PII detection, toxicity filtering, prompt injection
-- **Services**: Presidio + Guardrails Hub + Gemini
-- **Cost**: $0 (all components free/open-source)
-
----
-
-## 🛠️ Technology Stack
-
-### Core LLM
-- **Google Gemini 2.5 Flash** - FREE tier, fast inference
-
-### Frameworks
-- **FastAPI** - Web API framework
-- **LangChain** - LLM integration
-- **LangGraph** - Agent state management
-- **Guardrails Hub** - Safety validation
-
-### Data & Storage
-- **Qdrant** - Vector database (open-source)
-- **Redis** - Caching and sessions
-- **Mem0** - Persistent memory service
-
-### Monitoring
-- **Prometheus** - Metrics collection
-- **Langfuse** - LLM trace monitoring
-
-### Security
-- **Presidio** - PII detection (Microsoft)
-- **Pydantic** - Data validation
-
----
-
-## 📋 Requirements
-
-Each project has its own `requirements.txt`:
-
-**Common:**
-- Python 3.8+
-- FastAPI
-- Pydantic
-- LangChain
-- Google-Generativeai
-
-**Optional (for advanced projects):**
-- Qdrant-client
-- Redis
-- Mem0
-- Prometheus-client
-- Langfuse
-
----
-
-## 🔐 API Keys Needed (For Running)
-
-⚠️ **CRITICAL**: Never commit API keys to Git!
-
-```python
-# Create .env file (DO NOT COMMIT)
-GOOGLE_API_KEY=your_key_here
-MEM0_API_KEY=your_key_here  # Only for D5
-QDRANT_API_KEY=your_key_here  # Only for D4, D6
-```
-
-**Get Free API Keys:**
-- Google Gemini: https://ai.google.dev
-- Qdrant: https://qdrant.io (self-hosted or cloud)
-- Mem0: https://mem0.ai
-- Presidio: Open-source (no key needed)
-
----
-
-## 📖 Documentation
-
-- **[API_SAFETY_GUIDE.md](API_SAFETY_GUIDE.md)** - ⭐ Read this first!
-- **[TREE.md](TREE.md)** - Complete file structure
-- **Each D*/README.md** - Project-specific documentation
-- **Jupyter notebooks** - Code examples with explanations
-
----
-
-## 🧪 Testing Without APIs
-
-Run code without making actual API calls:
+Projects include script-based tests (for example `test_api.py`):
 
 ```bash
-# Test imports
-python -c "import langchain, fastapi; print('✅ OK')"
-
-# Check project structure
-python -c "import os; print([d for d in os.listdir('.') if d.startswith('D')])"
-
-# View notebook structure
-jupyter nbconvert --to script D1/travel-assistant/D1-assignment.ipynb --stdout | head -50
+python test_api.py
 ```
 
----
+> Note: several projects depend on external services/APIs (Gemini, Redis, Qdrant, Mem0, Langfuse), so tests require proper local setup.
 
-## ⚙️ Configuration
+## 📓 Notebook Resources
 
-### Environment Variables Template
+Each assignment includes Jupyter notebooks (`.ipynb`) that explain concepts and implementation decisions. Use these as guided learning resources before or alongside running the APIs.
 
-Create `.env` file in project root:
+## 🛠️ Troubleshooting
 
-```bash
-# API Keys
-GOOGLE_API_KEY=sk-...
-MEM0_API_KEY=...
-QDRANT_API_KEY=...
+- **Module import errors:** run `pip install -r requirements.txt` in the correct project folder
+- **Missing API key errors:** verify `.env` variables and restart the server
+- **Port conflicts:** set a different `API_PORT` in `.env`
+- **Service connection failures:** ensure Redis/Qdrant/Mem0/Langfuse services are running for advanced projects
 
-# Server
-API_PORT=8001
-API_HOST=0.0.0.0
+## 📄 License / Attribution
 
-# Database
-REDIS_HOST=localhost
-REDIS_PORT=6379
-QDRANT_URL=http://localhost:6333
-
-# Monitoring (Optional)
-LANGFUSE_API_KEY=...
-PROMETHEUS_PORT=8000
-
-# Safety (Optional)
-PRESIDIO_API_KEY=...
-```
-
----
-
-## 🔄 Development Workflow
-
-1. **Explore**: Read Jupyter notebooks first
-2. **Understand**: Review README.md in each project
-3. **Setup**: Create .env with API keys
-4. **Run**: Execute main.py or start API
-5. **Test**: Use provided test_api.py files
-6. **Learn**: Check comments in source code
-
----
-
-## 🐛 Troubleshooting
-
-### ImportError: No module named 'langchain'
-```bash
-pip install -r requirements.txt
-```
-
-### GOOGLE_API_KEY not configured
-```bash
-# Create .env file with real API key
-echo "GOOGLE_API_KEY=your_key_here" > .env
-```
-
-### Port already in use
-```bash
-# Change API_PORT in .env
-API_PORT=8002
-```
-
-### Rate limit errors
-- Wait a few minutes (free tier has 10 req/min limit)
-- Use delays between API calls
-
----
-
-## 📜 License
-
-This is an educational internship project repository.
-
----
-
-## ✨ Features Demonstrated
-
-✅ LLM API Integration (Google Gemini)
-✅ FastAPI Web Framework
-✅ Prompt Engineering & Templates
-✅ State Machine Workflows (LangGraph)
-✅ Vector Database Integration (Qdrant)
-✅ Caching Strategies (Redis, Semantic Cache)
-✅ Memory Services (Mem0)
-✅ Safety & Guardrails (Presidio, Toxic Detection)
-✅ Monitoring & Metrics (Prometheus, Langfuse)
-✅ PII Detection & Masking
-✅ Rate Limiting & Error Handling
-✅ Jupyter Notebook Documentation
-
----
-
-## 📞 Support
-
-For issues or questions:
-1. Check the README in specific project folder
-2. Review API_SAFETY_GUIDE.md
-3. Check API documentation for each service
-4. Refer to Jupyter notebooks for examples
-
----
-
-**Status**: ✅ Ready for GitHub Upload  
-**Date**: January 28, 2026  
-**Safety Level**: 🟢 MAXIMUM (APIs disabled by default)
+This repository is maintained for educational internship assignments and learning purposes.
