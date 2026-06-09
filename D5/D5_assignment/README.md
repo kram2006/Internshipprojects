@@ -1,5 +1,6 @@
 # Memory Travel Assistant API
 
+## 📖 Overview
 A sophisticated travel assistant API built with FastAPI, featuring persistent memory (Mem0), intelligent caching (RedisSemanticCache), request fingerprinting, and LangGraph workflow orchestration.
 
 ## 🎯 Features
@@ -9,6 +10,15 @@ A sophisticated travel assistant API built with FastAPI, featuring persistent me
 - **Request Fingerprinting**: Detects exact duplicate queries using SHA256 hashing
 - **LangGraph Workflow**: Orchestrates memory retrieval, caching, and LLM generation
 - **Gemini Flash LLM**: Fast, efficient AI-powered travel recommendations
+
+## 🧰 Tech Stack
+
+- Python + FastAPI
+- LangGraph + LangChain Google GenAI
+- Mem0 + Qdrant (memory layer)
+- Redis semantic cache
+- Pydantic + python-dotenv
+- Jupyter Notebook (`D5_assignment.ipynb`)
 
 ## 🏗️ Architecture
 
